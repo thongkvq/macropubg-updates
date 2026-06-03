@@ -1,0 +1,1 @@
+PARODA PRO public updater artifacts only.
